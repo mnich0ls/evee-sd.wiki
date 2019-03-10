@@ -1,6 +1,6 @@
 ## Web Scrapers
 
-Services that pull event information from disparate sties to compile into a single database. These services are scheduled to run a regular interval and push data into a staging database with some additional metadata such as, date information was scraped and source site it was scraped from.
+Services that pull event information from disparate sties to compile into a single database. These services are scheduled to run a regular interval and push data into a staging database with some additional metadata such as the date the information was scraped and the source site it was scraped from.
 
 ## Converters
 

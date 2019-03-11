@@ -1,4 +1,4 @@
-A list of events sites to consider scraping for events.
+A list of events sites to consider scraping.
 
 ### [sandiego.org](https://www.sandiego.org/explore/events.aspx)
 ### [San Diego Reader](https://www.sandiegoreader.com/events)

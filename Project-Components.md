@@ -30,4 +30,4 @@ This service feeds the UI with live event information. Ideally the API will prov
 ## Events UI 
 
 The user interface that allows users to find events. The UI should focus on being simple and unobstructed. Each event displayed should have enough information to convey its title, type, price, time, and location.
-![UI](https://www.finestcitycarpentry.com/wp-content/uploads/2019/03/Screen-Shot-2019-03-10-at-4.01.31-PM.png)
+![UI](https://user-images.githubusercontent.com/3977170/54093534-24285580-43dc-11e9-8548-119c7ea3f9ab.png)

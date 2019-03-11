@@ -1,0 +1,5 @@
+For now this project will be available in this public repository. I don't feel the need to create a private repository, have anyone complete NDAs, etc. while developing an MVP. I want to welcome as much feedback, creative input, and guidance for anyone interested in contributing to this project. 
+
+My hope is that creating thorough content here will allow both season developers and novices to participate and contribute. The ability to inspect the source and see other completed work should hopefully make it easy to contribute. 
+
+I have no specific requirements for technologies, frameworks, or languages. As long as a service or task can be implemented as a micro service and doesn't require any modification or extension of an existing implementation, I do not see any reason why it cannot be implemented using whatever technology you are familiar with and is suitable for the task at hand. 

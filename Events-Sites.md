@@ -1,0 +1,13 @@
+A list of events sites to consider scraping for events.
+
+### [San Diego Reader](https://www.sandiegoreader.com/events)
+### [Event Brite](https://www.eventbrite.com/d/ca--san-diego/events)
+### [San Diego Magazine](https://www.sandiegomagazine.com/calendar)
+### [The City of San Diego](https://www.sandiego.gov/events)
+### [Bands in Town](https://www.bandsintown.com/en/c/san-diego-ca)
+### [Meetup](https://www.meetup.com/find/events/?allMeetups=true&radius=50&userFreeform=San+Diego%2C+CA&mcId=z92101&mcName=San+Diego%2C+CA&eventFilter=all)
+### [San Diego Theaters](https://sandiegotheatres.org/calendar-5/)
+### [Cygnet Theater](http://www.cygnettheatre.com)
+### [Balboa Park](https://www.balboapark.org/events)
+### [Vavi](https://govavi.leagueapps.com/leagues?state=LIVE&locationId=&seasonId=&days=&levelId=&_ga=2.26583293.1742813550.1552014502-1770543235.1532528741)
+### [Active](https://www.active.com/search?keywords=&location=San+Diego%2C+CA%2C+USA&category=Activities&daterange=All+future+dates&clckmp=activecom_home_hero_activitysearch)

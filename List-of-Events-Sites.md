@@ -1,5 +1,6 @@
 A list of events sites to consider scraping for events.
 
+### [sandiego.org](https://www.sandiego.org/explore/events.aspx)
 ### [San Diego Reader](https://www.sandiegoreader.com/events)
 ### [Event Brite](https://www.eventbrite.com/d/ca--san-diego/events)
 ### [San Diego Magazine](https://www.sandiegomagazine.com/calendar)

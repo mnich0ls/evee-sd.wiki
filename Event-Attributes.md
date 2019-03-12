@@ -21,6 +21,11 @@ The price to attend the event, or free if the event is free.
 `date`
 
 An ISO 8601 formatted date of the event.
+### Time
+
+`time`
+
+A string formatted representation of the time of the event e.g. 7:00AM - exact formatting is not currently important.
 
 ### Thumbnail image URL
 

@@ -16,11 +16,24 @@ The area of San Diego where the event is located.
 `price`
 
 The price to attend the event, or free if the event is free.
-### Date
+### Dates
 
-`date`
+`dates`
 
-An ISO 8601 formatted date of the event.
+An object with the attributes: `start_date` and `end_date`. If there is no `end_date`, the value will be `0`. Dates are stored in ISO 8601 i.e. `2019-03-13`. An event that is "ongoing" will have the value: `ongoing` for its `end_date`. 
+
+Example:
+```json
+{
+    "event": {
+        "dates": {
+            "start_date": "2019-03-13",
+            "end_date": 0
+        }
+    }
+}
+```
+
 ### Time
 
 `time`
@@ -47,6 +60,8 @@ The site where the event was scraped from.
 
 # Event Metadata
 
+Metadata is an object stored on the event with the following attributes:
+
 ### Date Scraped
 
 `date_scraped`
@@ -65,8 +80,25 @@ The system status of the event i.e. new, active, inactive. Used by the API to de
 
 The score given to an event for its completeness and quality of information available. Used when de-duplicating events to determine which event to keep.
 
-### Original Data
+### Original Values
 
-`original_`
+`original_values`
 
-Any attribute which requires reformatting to a standardized format, such as dates, will store the original information under `original_[attribute_name]` i.e. `date` would be `original_date`
+Any object that contains all of the original values of the attributes that have been reformatted.
+
+Example:
+
+```json
+{
+    "event": {
+        "metadata": {
+            "date_scraped": "",
+            "status": "",
+            "quality_rating": "",
+            "original_values": {
+                "dates": "April 13, 2019"
+            }
+        }
+    }
+}
+```

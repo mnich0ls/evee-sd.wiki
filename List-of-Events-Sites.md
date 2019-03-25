@@ -6,6 +6,7 @@ A list of events sites to consider scraping.
 ### [San Diego Magazine](https://www.sandiegomagazine.com/calendar)
 ### [The City of San Diego](https://www.sandiego.gov/events)
 ### [Bands in Town](https://www.bandsintown.com/en/c/san-diego-ca)
+### [San Diego Concerts](https://sandiegoconcerts.eventticketscenter.com)
 ### [Meetup](https://www.meetup.com/find/events/?allMeetups=true&radius=50&userFreeform=San+Diego%2C+CA&mcId=z92101&mcName=San+Diego%2C+CA&eventFilter=all)
 ### [San Diego Theaters](https://sandiegotheatres.org/calendar-5/)
 ### [Cygnet Theater](http://www.cygnettheatre.com)

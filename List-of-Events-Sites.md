@@ -2,7 +2,7 @@ A list of events sites to consider scraping.
 
 ### [sandiego.org](https://www.sandiego.org/explore/events.aspx)
 ### [San Diego Reader](https://www.sandiegoreader.com/events)
-### [Event Brite](https://www.eventbrite.com/d/ca--san-diego/events)
+### [Eventbrite](https://www.eventbrite.com/d/ca--san-diego/events)
 ### [San Diego Magazine](https://www.sandiegomagazine.com/calendar)
 ### [The City of San Diego](https://www.sandiego.gov/events)
 ### [Bands in Town](https://www.bandsintown.com/en/c/san-diego-ca)

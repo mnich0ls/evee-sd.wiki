@@ -5,7 +5,8 @@ The list of events sites to index.
 ### [Eventbrite](https://www.eventbrite.com/d/ca--san-diego/events)
 ### [San Diego Magazine](https://www.sandiegomagazine.com/calendar)
 ### [The City of San Diego](https://www.sandiego.gov/events)
-### [Bands in Town](https://www.bandsintown.com/en/c/san-diego-ca)
+### [Bands in Town](https://www.bandsintown.com/en/c/san-diego-ca)* waiting to get API access 
+### [Songkick](https://www.songkick.com/developer/upcoming-events-for-metro-area)
 ### [San Diego Concerts](https://sandiegoconcerts.eventticketscenter.com)
 ### [Meetup](https://www.meetup.com/find/events/?allMeetups=true&radius=50&userFreeform=San+Diego%2C+CA&mcId=z92101&mcName=San+Diego%2C+CA&eventFilter=all)
 ### [San Diego Theaters](https://sandiegotheatres.org/calendar-5/)

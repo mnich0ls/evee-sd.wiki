@@ -1,14 +1,14 @@
 The list of events sites to index.
 
-### [sandiego.org](https://www.sandiego.org/explore/events.aspx)
-### [San Diego Reader](https://www.sandiegoreader.com/events)
-### [Eventbrite](https://www.eventbrite.com/d/ca--san-diego/events)
+### [sandiego.org](https://www.sandiego.org/explore/events.aspx) * done
+### [San Diego Reader](https://www.sandiegoreader.com/events) * in progress
+### [Eventbrite](https://www.eventbrite.com/d/ca--san-diego/events) * done
 ### [San Diego Magazine](https://www.sandiegomagazine.com/calendar)
 ### [The City of San Diego](https://www.sandiego.gov/events)
-### [Bands in Town](https://www.bandsintown.com/en/c/san-diego-ca)* waiting to get API access 
+### [Bands in Town](https://www.bandsintown.com/en/c/san-diego-ca) * waiting to get API access 
 ### [Songkick](https://www.songkick.com/developer/upcoming-events-for-metro-area)
 ### [San Diego Concerts](https://sandiegoconcerts.eventticketscenter.com)
-### [Meetup](https://www.meetup.com/find/events/?allMeetups=true&radius=50&userFreeform=San+Diego%2C+CA&mcId=z92101&mcName=San+Diego%2C+CA&eventFilter=all)
+### [Meetup](https://www.meetup.com/find/events/?allMeetups=true&radius=50&userFreeform=San+Diego%2C+CA&mcId=z92101&mcName=San+Diego%2C+CA&eventFilter=all) * done
 ### [San Diego Theaters](https://sandiegotheatres.org/calendar-5/)
 ### [Cygnet Theater](http://www.cygnettheatre.com)
 ### [Balboa Park](https://www.balboapark.org/events)

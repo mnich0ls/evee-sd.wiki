@@ -13,3 +13,4 @@ The list of events sites to index.
 ### [Balboa Park](https://www.balboapark.org/events)
 ### [Vavi](https://govavi.leagueapps.com/leagues?state=LIVE&locationId=&seasonId=&days=&levelId=&_ga=2.26583293.1742813550.1552014502-1770543235.1532528741)
 ### [Active](https://www.active.com/search?keywords=&location=San+Diego%2C+CA%2C+USA&category=Activities&daterange=All+future+dates&clckmp=activecom_home_hero_activitysearch)
+### [Active Kids](https://www.activekids.com)

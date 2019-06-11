@@ -16,3 +16,4 @@ The list of events sites to index.
 ### [Active](https://www.active.com/search?keywords=&location=San+Diego%2C+CA%2C+USA&category=Activities&daterange=All+future+dates&clckmp=activecom_home_hero_activitysearch)
 ### [Active Kids](https://www.activekids.com)
 ### [All for Good](https://www.allforgood.org/search?lat=32.715738&lng=-117.1610838&locationInput=san%20diego&radiusDropdown=within%2050%20miles)
+### [HandsOn San Diego](https://www.handsonsandiego.org/calendar) * having trouble accessing  the calendar API to get events programmatically
